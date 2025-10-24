@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Digital Citizenship</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      color: #f8fafc;
+      background-color: #0f172a;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+    header {
+      background: linear-gradient(to right,  #000000,#5a5a5a, #a0a0a0, #cfcfcf,#818181, #dbdbdb, #a0a0a0, #5a5a5a, #000000);
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background-color: #1e293b;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #93c5fd;
+      font-size: 1.1em;
+      text-decoration: none;
+      padding: 7px 12px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #f1f5f9;
+      color: #000;
+    }
+
+    main section {
+      min-height: 100vh;
+      padding: 50px;
+      display: none;
+      animation: fadeIn 1s ease;
+    }
+
+    main section.active {
+      display: block;
+    }
+
+    h2, h3 {
+      color: #38bdf8;
+    }
+
+    .image-placeholder {
+      width: 100%;
+      height: 250px;
+      background-color: #334155;
+      border: 2px dashed #38bdf8;
+      border-radius: 8px;
+      margin: 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #94a3b8;
+      font-style: italic;
+    }
+
+    a.button {
+      display: inline-block;
+      background-color: #38bdf8;
+      color: #000;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+
+    a.button:hover {
+      background-color: #0ea5e9;
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1e293b;
+      color: #cbd5e1;
+      font-size: 0.9em;
+    }
+
+    /* Backgrounds for each page */
+    #intro { background-color: #0f172a; }
+    #safety { background-color: #002b36; }
+    #privacy { background-color: #14213d; }
+    #respect { background-color: #1a1a2e; }
+    #footprint { background-color: #003049; }
+    #media { background-color: #13293d; }
+    #balance { background-color: #1d3557; }
+    #copyright { background-color: #001f3f; }
+
+    /* Header color matching */
+    #intro header { background: linear-gradient(to right, #0ea5e9, #38bdf8); }
+    #safety header { background: linear-gradient(to right, #0284c7, #00b4d8); }
+    #privacy header { background: linear-gradient(to right, #3b82f6, #6366f1); }
+    #respect header { background: linear-gradient(to right, #7c3aed, #4f46e5); }
+    #footprint header { background: linear-gradient(to right, #14b8a6, #06b6d4); }
+    #media header { background: linear-gradient(to right, #f59e0b, #fbbf24); }
+    #balance header { background: linear-gradient(to right, #10b981, #34d399); }
+    #copyright header { background: linear-gradient(to right, #ef4444, #f87171); }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      main section { padding: 20px; }
+      header h1 { font-size: 1.8em; }
+    }
+  </style>
+</head>
+
+<body>
+  <header style="color:rgb(0, 7, 48)"><h1>Digital Citizenship</h1></header>
+  <nav>
+    <a href="#intro" onclick="showPage('intro')">Home</a>
+    <a href="#safety" onclick="showPage('safety')">Safety</a>
+    <a href="#privacy" onclick="showPage('privacy')">Privacy</a>
+    <a href="#respect" onclick="showPage('respect')">Respect</a>
+    <a href="#footprint" onclick="showPage('footprint')">Footprint</a>
+    <a href="#media" onclick="showPage('media')">Misinformation</a>
+    <a href="#balance" onclick="showPage('balance')">Balance</a>
+    <a href="#copyright" onclick="showPage('copyright')">Copyright</a>
+  </nav>
+
+  <main>
+    <!-- HOME -->
+    <section id="intro" class="active">
+      <header>
+        <h1>Digital Citizenship</h1>
+        <p>What is it?</p>
+      </header>
+      <div class="image-placeholder"><img src="dc.webp" width=100% height=100%></div>
+      <p>Digital citizenship means being responsible, respectful, and informed while using the internet. It's about using technology to make positive choices, protect privacy, and treat others with kindness online. Being a good digital citizen also involves understanding the impact of your online actions on others and yourself. Every click, share, or comment contributes to your digital presence and can influence relationships, your reputation, and even your future opportunities. Developing strong digital citizenship skills includes critical thinking, empathy, and learning how to navigate the internet safely, ethically, and respectfully. With technology playing a central role in daily life, embracing digital citizenship allows you to participate confidently, responsibly, and thoughtfully in the online world.</p>
+    </section>
+
+    <!-- SAFETY -->
+    <section id="safety">
+      <header><h1>Online Safety</h1></header>
+      <div class="image-placeholder"><img src="onlinesafety-2.png" width=100% height=100%></div>
+      <p>Staying safe online requires more than just having a password—it involves being aware of the risks and taking proactive steps to protect yourself. Use strong, unique passwords for each account, enable two-factor authentication whenever possible, and regularly update your devices to protect against security vulnerabilities. Be cautious of emails, messages, or social media links from unknown sources, and never click on suspicious attachments. Avoid oversharing personal details online, as they can be used for identity theft or scams. Learning to recognize phishing attempts, malware, and other cyber threats is essential. Online safety also means knowing how to report unsafe content or behaviors and supporting others to do the same, creating a safer community for everyone.</p>
+      <a href="#intro" class="button" onclick="showPage('intro')">Back to Home</a>
+    </section>
+
+    <!-- PRIVACY -->
+    <section id="privacy">
+      <header><h1>Privacy & Data Protection</h1></header>
+      <div class="image-placeholder"><img src="dapri.webp" width=100% height=100%></div>
+      <p>Your personal information is extremely valuable, and protecting it should be a top priority. Review app permissions to understand what data is being collected, and adjust privacy settings on social media platforms to control who can see your information. Avoid sharing sensitive details such as your home address, phone number, or school name publicly. Remember that anything posted online can potentially be permanent, even if deleted later. Be mindful of apps and websites that track your activity or sell data to third parties. Digital privacy also involves knowing your rights, reading terms and conditions carefully, and making informed decisions about how and where your information is shared. Protecting your data helps prevent identity theft, unwanted advertising, and other privacy risks.</p>
+      <a href="#intro" class="button" onclick="showPage('intro')">Back to Home</a>
+    </section>
+
+    <!-- RESPECT -->
+    <section id="respect">
+      <header><h1>Respect & Cyberbullying</h1></header>
+      <div class="image-placeholder"><img src="cyber.webp" width=100% height=100%></div>
+      <p>Treating others with respect online is just as important as in-person interactions. Avoid making negative or hurtful comments, and think before you post or share content. Cyberbullying can cause serious emotional harm, so always stand up against harassment and support individuals who are being targeted. Respect includes acknowledging differences, being patient, and fostering positive online discussions. Digital etiquette also involves giving credit for others’ work, communicating politely, and being mindful of cultural and social differences. By modeling respectful behavior, you can contribute to a more inclusive, safe, and welcoming online environment for yourself and others.</p>
+      <a href="#intro" class="button" onclick="showPage('intro')">Back to Home</a>
+    </section>
+
+    <!-- FOOTPRINT -->
+    <section id="footprint">
+      <header><h1>Digital Footprint</h1></header>
+      <div class="image-placeholder"><img src="digital-footprint.webp" width=100% height=100%></div>
+      <p>Every action you take online leaves a trace that contributes to your digital footprint. This includes posts, likes, shares, comments, and even passive activity such as browsing history. A positive digital footprint can enhance your reputation, while careless behavior may have long-term consequences, affecting school, employment, and personal relationships. Regularly reviewing old accounts, cleaning up unnecessary content, and managing privacy settings can help maintain a healthy online presence. Being aware of the permanence of online actions encourages thoughtful decision-making, responsible sharing, and conscious engagement. Remember, digital footprints are part of your identity in the online world, and managing them carefully ensures that you present yourself in a positive and professional manner.</p>
+      <a href="#intro" class="button" onclick="showPage('intro')">Back to Home</a>
+    </section>
+
+    <!-- MEDIA -->
+    <section id="media">
+      <header><h1>Media Literacy & Misinformation</h1></header>
+      <div class="image-placeholder"><img src="Media Literacy.png" width=100% height=100%></div>
+      <p>Media literacy is the ability to critically evaluate the information you encounter online and determine whether it is credible, reliable, and unbiased. Before sharing news, check if the source is trustworthy and supported by evidence from multiple reputable outlets. Fact-check claims using reliable websites and avoid spreading rumors, clickbait, or sensationalized headlines. Understand how algorithms and social media platforms can amplify misinformation, and learn to recognize biased or misleading content. Teaching yourself to question sources, analyze information, and seek out balanced perspectives not only protects you from being misled but also helps prevent the spread of false information to others. Developing strong media literacy skills empowers you to make informed decisions and contribute to a well-informed online community.</p>
+      <a href="#intro" class="button" onclick="showPage('intro')">Back to Home</a>
+    </section>
+
+    <!-- BALANCE -->
+    <section id="balance">
+      <header><h1>Screen Time & Wellbeing</h1></header>
+      <div class="image-placeholder"><img src="Too-much-screen-time.jpeg" width=100% height=100%></div>
+      <p>Maintaining a healthy balance between online activities and real-world responsibilities is crucial for mental and physical well-being. Excessive screen time can lead to fatigue, sleep disturbances, and reduced productivity. Set clear limits for device use, schedule breaks, and prioritize face-to-face interactions with family and friends. Engage in offline activities such as exercise, hobbies, or spending time in nature to recharge your mind and body. Being mindful of how you spend your time online can help you develop better focus, manage stress, and improve overall quality of life. Establishing a balanced digital routine encourages responsible use of technology while supporting a healthy, fulfilling lifestyle.</p>
+      <a href="#intro" class="button" onclick="showPage('intro')">Back to Home</a>
+    </section>
+
+    <!-- COPYRIGHT -->
+    <section id="copyright">
+      <header><h1>Copyright & Fair Use</h1></header>
+      <div class="image-placeholder"><img src="maxresdefault.jpg" width=100% height=100%></div>
+      <p>Respecting copyright means acknowledging the rights of content creators and using materials legally and ethically. Always give credit to the authors, artists, or developers whose work you use. When sharing or adapting content, check whether it is free-to-use or requires permission. Understand the concept of fair use, which allows limited use of copyrighted material for educational or transformative purposes. Avoid downloading or sharing pirated content, as this violates copyright laws and can have legal consequences. By respecting intellectual property, you not only protect yourself but also support creators and promote ethical online behavior. Learning about copyright encourages responsible sharing and helps maintain a trustworthy digital environment.</p>
+      <a href="#intro" class="button" onclick="showPage('intro')">Back to Home</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Digital Citizenship by Nahom Girmay</p>
+  </footer>
+
+  <script>
+    function showPage(id) {
+      document.querySelectorAll("main section").forEach(sec => sec.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+    }
+  </script>
+</body>
+</html>
